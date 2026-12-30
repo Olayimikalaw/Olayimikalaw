@@ -1,0 +1,14 @@
+/*style rules*/
+#body {font-family:serif;}
+#top {font-size:540%} 
+#info {font-size:270%}
+#main{font-size:270%}
+#footer{font-size:270%;}
+#nm{position:fixed;bottom:0%;right:0%;width:0%;height:0%;}
+#nmb{position:fixed;bottom:0%;right:2%;border:solid 2px;border-radius:20%;background-color:black;color:white}
+article {text-align:center;border:solid}
+.date {font-size:80%;}
+#hair {width:100%;background-color:black;text-align:center;color:white}
+a{color:black}
+a:hover,a:visited{color:#999999}
+#cont{text-align:center;font-size:90%;background-color:black;color:white}
