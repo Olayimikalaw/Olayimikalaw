@@ -1,10 +1,10 @@
 /*style rules*/
 #top {font-size:200%}
-#body {font-family:serif;padding-top:20%}
+#body {font-family:serif;}
 #nm{position:fixed;bottom:0%;right:0%;width:0%;height:0%;}
 #nmb{position:fixed;bottom:0%;right:2%;border:solid 2px;border-radius:20%;background-color:black;color:white}
 article {text-align:center;border:solid}
 .date {font-size:80%;}
-#hair {position:fixed;top:-2.5%;left:0%;width:100%;height:10%;background-color:black;text-align:center;color:white;z-index:1000}
+#hair {width:100%;background-color:black;text-align:center;color:white;}
 #cont{text-align:center;font-size:90%;background-color:black;color:white}
-#lau{font-size:69%;text-align:center}
+#lau{font-size:90%;text-align:center}
