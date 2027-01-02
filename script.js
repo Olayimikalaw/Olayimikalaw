@@ -10,7 +10,7 @@ function nightMode(){
   title.style.color='white';
   title.style.background='black';
   foot.style.color='white';
-  linkk.style.color='#0099FF';
+  linkk.style.color='#00FFFF';
   } 
   
   else{
